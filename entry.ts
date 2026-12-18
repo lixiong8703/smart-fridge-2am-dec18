@@ -2,7 +2,7 @@
 // can be reviewed (and tested) without touching the file-writing code.
 
 export const ENTRY: string =
-  "Fourth 2 AM opening: the leftovers have seen your face in my cold glow more tonight than your pillow has.";
+  "Fourth 2 AM opening: the leftovers have seen your face in my cold glow more than your pillow has.";
 
 // Gate: UTF-8 text of 1-180 characters, not only whitespace. On top of the
 // gate, enforce the premise the judge weighs first: an explicit 2 AM, the
